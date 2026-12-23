@@ -1,0 +1,1630 @@
+{
+ "version": 1,
+ "courses": [
+  {
+   "id": "00041037",
+   "code": "00041037",
+   "name": "通用学术英语II",
+   "credit": 2.0,
+   "term": 1,
+   "category": "专项基础",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "00041038",
+   "code": "00041038",
+   "name": "通用学术英语III",
+   "credit": 2.0,
+   "term": 2,
+   "category": "专项基础",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "00041039",
+   "code": "00041039",
+   "name": "通用学术英语IV",
+   "credit": 2.0,
+   "term": 3,
+   "category": "专项基础",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "00041044",
+   "code": "00041044",
+   "name": "学术英语读写",
+   "credit": 2.0,
+   "term": 4,
+   "category": "专项基础",
+   "note": "进阶I级，与学术英语口语二选一",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "00041045",
+   "code": "00041045",
+   "name": "学术英语口语",
+   "credit": 2.0,
+   "term": 4,
+   "category": "专项基础",
+   "note": "进阶I级，与学术英语读写二选一",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "00272004",
+   "code": "00272004",
+   "name": "计算机信息技术（计算思维）",
+   "credit": 3.0,
+   "term": 1,
+   "category": "专项基础",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "00272005",
+   "code": "00272005",
+   "name": "程序设计及应用（C语言）",
+   "credit": 4.0,
+   "term": 2,
+   "category": "专项基础",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "00320001",
+   "code": "00320001",
+   "name": "大学生心理健康教育",
+   "credit": 2.0,
+   "term": 2,
+   "category": "专项基础",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB1103",
+   "code": "MAAB1103",
+   "name": "解析几何",
+   "credit": 4.0,
+   "term": 1,
+   "category": "学科基础",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB1106",
+   "code": "MAAB1106",
+   "name": "数学分析（I）",
+   "credit": 5.0,
+   "term": 1,
+   "category": "学科基础",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB3373",
+   "code": "MAAB3373",
+   "name": "高等代数（一）",
+   "credit": 4.0,
+   "term": 1,
+   "category": "学科基础",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "00081007",
+   "code": "00081007",
+   "name": "普通物理学（三）",
+   "credit": 4.0,
+   "term": 2,
+   "category": "学科基础",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB1108",
+   "code": "MAAB1108",
+   "name": "数学分析（II）",
+   "credit": 5.0,
+   "term": 2,
+   "category": "学科基础",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB1109",
+   "code": "MAAB1109",
+   "name": "高等代数（二）",
+   "credit": 5.0,
+   "term": 2,
+   "category": "学科基础",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "00081010",
+   "code": "00081010",
+   "name": "普通物理实验",
+   "credit": 1.0,
+   "term": 3,
+   "category": "学科基础",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB1110",
+   "code": "MAAB1110",
+   "name": "数学分析（III）",
+   "credit": 5.0,
+   "term": 3,
+   "category": "学科基础",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB2103",
+   "code": "MAAB2103",
+   "name": "常微分方程",
+   "credit": 4.0,
+   "term": 3,
+   "category": "学科基础",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "STAT3351",
+   "code": "STAT3351",
+   "name": "概率论强化",
+   "credit": 4.0,
+   "term": 3,
+   "category": "学科基础",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "STAT3347",
+   "code": "STAT3347",
+   "name": "数理统计",
+   "credit": 3.0,
+   "term": 4,
+   "category": "学科基础",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "STAT3325",
+   "code": "STAT3325",
+   "name": "统计学基础",
+   "credit": 3.0,
+   "term": 3,
+   "category": "专业核心",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "STAT2103",
+   "code": "STAT2103",
+   "name": "抽样调查",
+   "credit": 4.0,
+   "term": 4,
+   "category": "专业核心",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "STAT3318",
+   "code": "STAT3318",
+   "name": "定性数据分析",
+   "credit": 3.0,
+   "term": 4,
+   "category": "专业核心",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "STAT3206",
+   "code": "STAT3206",
+   "name": "应用多元分析",
+   "credit": 2.5,
+   "term": 5,
+   "category": "专业核心",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "STAT3208",
+   "code": "STAT3208",
+   "name": "应用回归分析",
+   "credit": 3.5,
+   "term": 5,
+   "category": "专业核心",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "STAT3349",
+   "code": "STAT3349",
+   "name": "统计计算",
+   "credit": 4.5,
+   "term": 5,
+   "category": "专业核心",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "STAT3207",
+   "code": "STAT3207",
+   "name": "应用时间序列",
+   "credit": 3.5,
+   "term": 6,
+   "category": "专业核心",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "STAT3328",
+   "code": "STAT3328",
+   "name": "应用随机过程",
+   "credit": 3.0,
+   "term": 6,
+   "category": "专业核心",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "TS0001",
+   "code": "TS0001",
+   "name": "通识选修（一）",
+   "credit": 2.0,
+   "term": 1,
+   "category": "通识选修",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "TS0002",
+   "code": "TS0002",
+   "name": "通识选修（二）",
+   "credit": 2.0,
+   "term": 2,
+   "category": "通识选修",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "TS0003",
+   "code": "TS0003",
+   "name": "通识选修（三）",
+   "credit": 2.0,
+   "term": 3,
+   "category": "通识选修",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "TS0004",
+   "code": "TS0004",
+   "name": "通识选修（四）",
+   "credit": 2.0,
+   "term": 4,
+   "category": "通识选修",
+   "note": "",
+   "included": true,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB3316",
+   "code": "MAAB3316",
+   "name": "数学基础讲座I",
+   "credit": 2.0,
+   "term": 1,
+   "category": "专业选修",
+   "note": "基础模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB3317",
+   "code": "MAAB3317",
+   "name": "数学基础讲座II",
+   "credit": 2.0,
+   "term": 2,
+   "category": "专业选修",
+   "note": "基础模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB3318",
+   "code": "MAAB3318",
+   "name": "数学基础讲座III",
+   "credit": 2.0,
+   "term": 3,
+   "category": "专业选修",
+   "note": "基础模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB3332",
+   "code": "MAAB3332",
+   "name": "组合数学",
+   "credit": 3.0,
+   "term": 3,
+   "category": "专业选修",
+   "note": "基础模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB3375",
+   "code": "MAAB3375",
+   "name": "拓扑学I",
+   "credit": 3.0,
+   "term": 3,
+   "category": "专业选修",
+   "note": "基础模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB2301",
+   "code": "MAAB2301",
+   "name": "复变函数（二）",
+   "credit": 2.0,
+   "term": 4,
+   "category": "专业选修",
+   "note": "基础模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB3378",
+   "code": "MAAB3378",
+   "name": "抽象代数",
+   "credit": 4.0,
+   "term": 4,
+   "category": "专业选修",
+   "note": "基础模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB3109",
+   "code": "MAAB3109",
+   "name": "实变函数（二）",
+   "credit": 4.0,
+   "term": 5,
+   "category": "专业选修",
+   "note": "基础模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB3327",
+   "code": "MAAB3327",
+   "name": "伽罗瓦理论",
+   "credit": 3.0,
+   "term": 5,
+   "category": "专业选修",
+   "note": "基础模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB3330",
+   "code": "MAAB3330",
+   "name": "交换代数",
+   "credit": 3.0,
+   "term": 5,
+   "category": "专业选修",
+   "note": "基础模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB3380",
+   "code": "MAAB3380",
+   "name": "模与表示论",
+   "credit": 3.0,
+   "term": 5,
+   "category": "专业选修",
+   "note": "基础模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB3203",
+   "code": "MAAB3203",
+   "name": "数学物理方程",
+   "credit": 4.0,
+   "term": 6,
+   "category": "专业选修",
+   "note": "基础模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB3302",
+   "code": "MAAB3302",
+   "name": "数学分析选讲",
+   "credit": 3.0,
+   "term": 6,
+   "category": "专业选修",
+   "note": "基础模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB3319",
+   "code": "MAAB3319",
+   "name": "高等代数选讲",
+   "credit": 2.0,
+   "term": 6,
+   "category": "专业选修",
+   "note": "基础模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "MAAB3340",
+   "code": "MAAB3340",
+   "name": "高等数理统计",
+   "credit": 3.0,
+   "term": 7,
+   "category": "专业选修",
+   "note": "基础模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "STAT3348",
+   "code": "STAT3348",
+   "name": "高等概率论",
+   "credit": 3.0,
+   "term": 7,
+   "category": "专业选修",
+   "note": "基础模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "INCS3317",
+   "code": "INCS3317",
+   "name": "计算机网络",
+   "credit": 3.5,
+   "term": 3,
+   "category": "专业选修",
+   "note": "应用模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "INCS3329",
+   "code": "INCS3329",
+   "name": "Python程序设计",
+   "credit": 3.0,
+   "term": 3,
+   "category": "专业选修",
+   "note": "应用模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "INCS3106",
+   "code": "INCS3106",
+   "name": "数据结构",
+   "credit": 4.5,
+   "term": 4,
+   "category": "专业选修",
+   "note": "应用模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "INCS3107",
+   "code": "INCS3107",
+   "name": "软件设计基础",
+   "credit": 3.0,
+   "term": 5,
+   "category": "专业选修",
+   "note": "应用模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "STAT1023",
+   "code": "STAT1023",
+   "name": "经济学",
+   "credit": 3.0,
+   "term": 5,
+   "category": "专业选修",
+   "note": "应用模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "STAT3016",
+   "code": "STAT3016",
+   "name": "金融学概论",
+   "credit": 3.0,
+   "term": 5,
+   "category": "专业选修",
+   "note": "应用模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "FIMA1011",
+   "code": "FIMA1011",
+   "name": "风险管理",
+   "credit": 3.0,
+   "term": 6,
+   "category": "专业选修",
+   "note": "应用模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "INCS3305",
+   "code": "INCS3305",
+   "name": "运筹学",
+   "credit": 3.0,
+   "term": 6,
+   "category": "专业选修",
+   "note": "应用模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "INCS3336",
+   "code": "INCS3336",
+   "name": "数据科学概论",
+   "credit": 3.5,
+   "term": 6,
+   "category": "专业选修",
+   "note": "应用模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "STAT3327",
+   "code": "STAT3327",
+   "name": "金融统计分析",
+   "credit": 2.5,
+   "term": 6,
+   "category": "专业选修",
+   "note": "应用模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "STAT3329",
+   "code": "STAT3329",
+   "name": "质量工程管理与ISO",
+   "credit": 3.0,
+   "term": 6,
+   "category": "专业选修",
+   "note": "应用模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "STAT3331",
+   "code": "STAT3331",
+   "name": "保险精算",
+   "credit": 3.0,
+   "term": 6,
+   "category": "专业选修",
+   "note": "应用模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "STAT3335",
+   "code": "STAT3335",
+   "name": "金融数学（双语）",
+   "credit": 3.0,
+   "term": 6,
+   "category": "专业选修",
+   "note": "应用模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "STAT3324",
+   "code": "STAT3324",
+   "name": "期权期货定价分析",
+   "credit": 3.5,
+   "term": 7,
+   "category": "专业选修",
+   "note": "应用模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "STAT3319",
+   "code": "STAT3319",
+   "name": "非参数统计",
+   "credit": 3.0,
+   "term": 8,
+   "category": "专业选修",
+   "note": "应用模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "STAT3326",
+   "code": "STAT3326",
+   "name": "应用统计方法选讲",
+   "credit": 2.0,
+   "term": 8,
+   "category": "专业选修",
+   "note": "应用模块",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "INCS1005",
+   "code": "INCS1005",
+   "name": "数学模型与数学软件",
+   "credit": 4.5,
+   "term": 4,
+   "category": "专业选修",
+   "note": "应用模块·限选",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  },
+  {
+   "id": "STAT3304",
+   "code": "STAT3304",
+   "name": "试验设计",
+   "credit": 3.0,
+   "term": 6,
+   "category": "专业选修",
+   "note": "应用模块·限选",
+   "included": false,
+   "locked": false,
+   "items": [
+    {
+     "name": "平时分",
+     "weight": 30,
+     "score": null,
+     "confirmed": false
+    },
+    {
+     "name": "期末",
+     "weight": 70,
+     "score": null,
+     "confirmed": false
+    }
+   ]
+  }
+ ]
+}
